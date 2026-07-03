@@ -1,0 +1,32 @@
+{
+  "region": {
+    "left": 1310,
+    "top": 226,
+    "width": 826,
+    "height": 1048
+  },
+  "key_left": "left",
+  "key_right": "right",
+  "key_launch": "space",
+  "deadzone_frac": 0.025,
+  "launch_delay_s": 1.1,
+  "launch_cooldown_s": 1.4,
+
+  "target_mode": "follow",
+  "search_top": 0.13,
+  "search_bottom": 0.90,
+  "search_margin": 0.015,
+  "cart_y": 0.90,
+  "brown_hsv_low": [0, 60, 45],
+  "brown_hsv_high": [22, 255, 235],
+  "motion_thresh": 16,
+  "min_area_frac": 0.10,
+  "max_area_frac": 4.0,
+  "gate_base": 0.28,
+  "vel_alpha": 0.45,
+  "lost_keep_frames": 18,
+  "cart_blind_half_frac": 0.11,
+
+  "debug": false,
+  "debug_window_pos": null
+}
